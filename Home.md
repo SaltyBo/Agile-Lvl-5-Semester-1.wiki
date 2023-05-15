@@ -23,9 +23,16 @@ List of our personas from iteration 1
 1. Sandra Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%201.docx))
 1. Noah Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%202.docx))
 1. Brittney Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%203.docx))
+1. Persona Review ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%20Reviews.docx))
 
 # Gantt Chart 
+A copy of our Gantt Chart from iterations 2 and 3
+
+Gantt Chart ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%202/Agile_Gantt_chart%20Ben%2CBodie%2CJordan.xlsx))
 
 # Resource planning 
+A copy of our Resource plan from iteration 2
+
+Resource list ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%202/Reasource%20List.docx))
 
 # Progress reports
