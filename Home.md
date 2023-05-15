@@ -13,8 +13,16 @@ A copy of our meeting reports for the three iterations:
 1. Group meeting report 3 (click here)
 
 # Stakeholders 
+A copy of our Stakeholder Register from iteration 1
+
+Stakeholder Register ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Stakeholder%20Register.docx))
 
 # Personas 
+List of our personas from iteration 1
+
+Sandra Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%201.docx))
+Noah Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%202.docx))
+Brittney Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%203.docx))
 
 # Gantt Chart 
 
