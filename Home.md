@@ -12,3 +12,12 @@ A copy of our meeting reports for the three iterations:
 1. Group meeting report 2 (click here)
 1. Group meeting report 3 (click here)
 
+# Stakeholders 
+
+# Personas 
+
+# Gantt Chart 
+
+# Resource planning 
+
+# Progress reports
