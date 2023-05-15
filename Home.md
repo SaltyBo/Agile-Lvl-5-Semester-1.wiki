@@ -20,9 +20,9 @@ Stakeholder Register ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semest
 # Personas 
 List of our personas from iteration 1
 
-Sandra Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%201.docx))
-Noah Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%202.docx))
-Brittney Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%203.docx))
+1. Sandra Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%201.docx))
+1. Noah Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%202.docx))
+1. Brittney Persona ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Persona%203.docx))
 
 # Gantt Chart 
 
