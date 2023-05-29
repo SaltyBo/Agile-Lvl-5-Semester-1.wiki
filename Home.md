@@ -36,3 +36,8 @@ A copy of our Resource plan from iteration 2
 Resource list ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%202/Reasource%20List.docx))
 
 # Progress reports
+
+# Risk register
+A copy of our Risk register from iteration 3
+
+Risk register ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%203/Risk%20Register.docx))
