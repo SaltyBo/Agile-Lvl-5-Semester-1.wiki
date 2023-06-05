@@ -40,7 +40,7 @@ A copy of our progress reports from all iterations
 
 1. Progress report 1 ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%201/Iteration%201%20Progress%20Report.docx))
 1. Progress report 2 ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%202/Iteration%202%20Progress%20Report.docx))
-1. Progress report 3
+1. Progress report 3 ([Click here](https://github.com/SaltyBo/Agile-Lvl-5-Semester-1/blob/main/Iteration%203/Progress%20Report%203.docx))
 
 # Risk register
 A copy of our Risk register from iteration 3
